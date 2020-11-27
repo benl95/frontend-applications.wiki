@@ -17,6 +17,6 @@
 **Framework**
 
 * **[JSX](https://github.com/benl95/frontend-applications/wiki/JSX)**
-* **[Rendering elements]()**
+* **[Rendering elements](https://github.com/benl95/frontend-applications/wiki/Rendering-element)**
 * **[Components and props]()**
 * **[State and lifecycle]()**
