@@ -2,7 +2,7 @@
 
 **React fundamentals tutorial**
 
-* **[React fundamentals tutorials]()**
+* **[Create my first component]()**
 
 **Modern React with Redux course**
 
