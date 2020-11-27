@@ -1,3 +1,5 @@
+The course started off with and introduction and explanation about JSX. 
+
 Rendering of elements is mainly done via JSX. This is a syntax extension to Javascript. It is also possible to do create and render components with Javascript but the React docs recommend to use JSX. 
 
 In the following code I created a App component and used JSX to render it to view. JSX makes it possible to use expressions inside JSX elements. 
