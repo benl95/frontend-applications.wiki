@@ -12,7 +12,7 @@
 
 **Coolest component**
 
-* **[BarChart]()**
+* **[BarChart](https://github.com/benl95/frontend-applications/wiki/BarChart)**
 
 **Framework**
 
