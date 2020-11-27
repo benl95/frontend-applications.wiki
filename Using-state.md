@@ -85,3 +85,5 @@ Southern hemisphere content:
 
 
 After this I decided to put the course on hold because I was feeling like the coming subjects in the course would be to advanced for me to understand. To get a better understanding and create a fundament I decided to continue with reading the official docs of the React framework. The reason I also did this course was because the documentation could be a little abstract at times and I wanted to see for myself what is possible with React, hence I chose to do part of the course. 
+
+Source: [Modern React with Redux](https://www.udemy.com/course/react-redux/)
