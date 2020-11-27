@@ -73,4 +73,15 @@ class App extends React.Component {
 
 ```
 
+The result is the following:
+
+Northern hemisphere content:
+
+<img width="289" alt="Schermafbeelding 2020-11-27 om 11 52 52" src="https://user-images.githubusercontent.com/43675725/100441916-7d03ba00-30a7-11eb-9abc-17313a43b82c.png">
+
+Southern hemisphere content:
+
+<img width="292" alt="Schermafbeelding 2020-11-27 om 11 54 26" src="https://user-images.githubusercontent.com/43675725/100441936-87be4f00-30a7-11eb-8b98-fed9ca14a52a.png">
+
+
 After this I decided to put the course on hold because I was feeling like the coming subjects in the course would be to advanced for me to understand. To get a better understanding and create a fundament I decided to continue with reading the official docs of the React framework. The reason I also did this course was because the documentation could be a little abstract at times and I wanted to see for myself what is possible with React, hence I chose to do part of the course. 
