@@ -48,3 +48,5 @@ const ApprovalCard = (props) => {
 The result is the following:
 
 <img width="291" alt="Schermafbeelding 2020-11-27 om 11 21 42" src="https://user-images.githubusercontent.com/43675725/100438679-cd2c4d80-30a2-11eb-9364-2b293d58eb46.png">
+
+Source: [Modern React with Redux](https://www.udemy.com/course/react-redux/)
