@@ -38,3 +38,5 @@ ReactDOM.render(<App />, document.querySelector('#root'));
 The result is the following: 
 
 <img width="318" alt="Schermafbeelding 2020-11-27 om 11 25 28" src="https://user-images.githubusercontent.com/43675725/100439071-52affd80-30a3-11eb-9eeb-67c352bb08b6.png">
+
+Source: [Modern React with Redux](https://www.udemy.com/course/react-redux/)
