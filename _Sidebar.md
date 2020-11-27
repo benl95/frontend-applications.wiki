@@ -2,7 +2,7 @@
 
 **React fundamentals tutorial**
 
-* **[Create my first component]()**
+* **[Create my first component](https://github.com/benl95/frontend-applications/wiki/HelloWorld)**
 
 **Modern React with Redux course**
 
