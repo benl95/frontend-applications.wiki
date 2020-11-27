@@ -7,7 +7,7 @@
 **Modern React with Redux course**
 
 * **[JSX](https://github.com/benl95/frontend-applications/wiki/JSX)**
-* **[Create a component]()**
+* **[Create and compose components](https://github.com/benl95/frontend-applications/wiki/Modern-React-with-Redux:-components)**
 * **[Use state]()**
 
 **Framework**
