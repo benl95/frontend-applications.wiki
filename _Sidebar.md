@@ -10,6 +10,10 @@
 * **[Create and compose components](https://github.com/benl95/frontend-applications/wiki/Modern-React-with-Redux:-components)**
 * **[Use state](https://github.com/benl95/frontend-applications/wiki/Using-state)**
 
+**Coolest component**
+
+* **[BarChart]()**
+
 **Framework**
 
 * **[JSX]()**
