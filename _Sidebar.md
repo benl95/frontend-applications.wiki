@@ -18,5 +18,5 @@
 
 * **[JSX](https://github.com/benl95/frontend-applications/wiki/JSX)**
 * **[Rendering elements](https://github.com/benl95/frontend-applications/wiki/Rendering-element)**
-* **[Components and props]()**
+* **[Components and props](https://github.com/benl95/frontend-applications/wiki/Components-and-props)**
 * **[State and lifecycle]()**
