@@ -1,4 +1,4 @@
-To start off learning React I went to the documentation of React and saw that they recommended a tutorial to get an overview of what react does and what the fundamentals are. The tutorial can be found on [React Tutorial: An Overview and Walkthrough](https://www.taniarascia.com/getting-started-with-react/).
+To start off learning React I went to the documentation of React and saw that they recommended a tutorial to get an overview of what react does and what the fundamentals are.
 
 To create a React app you first go to the terminal and browse to the desired directory:
 
@@ -39,4 +39,5 @@ ReactDOM.render(<App />, document.getElementById('root'));
 
 ```
 
+Source: [React Tutorial: An Overview and Walkthrough](https://www.taniarascia.com/getting-started-with-react/).
 
